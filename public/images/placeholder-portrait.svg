@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#030303"/>
+  <radialGradient id="rim" cx="55%" cy="34%" r="48%">
+    <stop offset="0%" stop-color="#FF7A38" stop-opacity="0.34"/>
+    <stop offset="55%" stop-color="#E86F35" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#030303" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="800" height="1000" fill="url(#rim)"/>
+  <circle cx="400" cy="340" r="135" fill="#181614" stroke="#FF7A38" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M190 880C190 675 280 545 400 545C520 545 610 675 610 880" fill="#141210" stroke="#FF7A38" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="400" y="945" text-anchor="middle" fill="#6B665E" font-family="monospace" font-size="16" letter-spacing="4">REPLACE WITH YOUR PORTRAIT PHOTO</text>
+</svg>

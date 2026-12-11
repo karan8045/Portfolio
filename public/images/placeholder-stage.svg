@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0A09"/>
+  <radialGradient id="spot" cx="50%" cy="22%" r="65%">
+    <stop offset="0%" stop-color="#FF7A38" stop-opacity="0.25"/>
+    <stop offset="60%" stop-color="#1A1714" stop-opacity="0.4"/>
+    <stop offset="100%" stop-color="#030303" stop-opacity="0.95"/>
+  </radialGradient>
+  <rect width="1600" height="1000" fill="url(#spot)"/>
+  <line x1="0" y1="760" x2="1600" y2="760" stroke="#EDEAE4" stroke-opacity="0.08"/>
+  <text x="800" y="510" text-anchor="middle" fill="#6B665E" font-family="monospace" font-size="22" letter-spacing="6">SPEAKING / STAGE PHOTO PLACEHOLDER</text>
+</svg>
