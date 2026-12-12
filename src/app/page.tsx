@@ -25,7 +25,7 @@ export default function HomePage() {
 
   return (
     <>
-      <Experience portraitImage={identity.portraitImage} />
+      <Experience />
       <Navigation
         brandName={identity.fullName}
         links={navigation.links}
@@ -34,62 +34,17 @@ export default function HomePage() {
       />
 
       <main id="main">
-        {/* HERO */}
-        <section className="hero" id="top">
-          <div className="hero-grid" aria-hidden="true" />
-          <div className="hero-topline">
-            <span>
-              <i className="live-dot" />
-              {identity.roleTriplet}
-            </span>
+        <section className="panorama" id="top" aria-labelledby="intro-title">
+          <div className="panorama-art" aria-hidden="true" />
+          <div className="panorama-copy">
+            <p className="eyebrow">{identity.heroKicker}</p>
+            <h1 id="intro-title">{identity.fullName}</h1>
+            <p>{identity.heroSubtitle}</p>
+            <a className="panorama-link" href="#work">Explore my work <ArrowDown size={16} /></a>
+          </div>
+          <div className="panorama-foot">
             <span>{identity.locationBadge}</span>
-          </div>
-
-          <div className="hero-content">
-            <span className="hero-kicker">
-              <SignalText>{identity.heroKicker}</SignalText>
-            </span>
-            <h1>
-              <span className="line-mask">
-                <span className="reveal-line">
-                  {identity.firstName} <em>{identity.lastName}</em>
-                </span>
-              </span>
-            </h1>
-            <div className="hero-description">
-              <p>{identity.heroSubtitle}</p>
-              <div className="hero-actions">
-                <a className="pill-link" href="#work">
-                  <SignalText>Explore my work</SignalText>
-                  <ArrowDown size={15} />
-                </a>
-                <a className="text-link" href="#contact">
-                  <SignalText>Start a conversation</SignalText>
-                  <ArrowUpRight size={15} />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="hero-side-note">
-            <span>{identity.sideLabel}</span>
-            <span>
-              {identity.sidePillars[0]}
-              <br />
-              {identity.sidePillars[1]}
-              <br />
-              {identity.sidePillars[2]}
-            </span>
-          </div>
-
-          <div className="hero-bottom">
-            <a href="#about">
-              <span className="scroll-line" />
-              SCROLL TO DISCOVER
-              <ArrowDown size={12} />
-            </a>
-            <span>{identity.sinceText}</span>
-            <span className="hero-edition">{identity.editionText}</span>
+            <a href="#about">Scroll to discover <ArrowDown size={12} /></a>
           </div>
         </section>
 
@@ -119,6 +74,7 @@ export default function HomePage() {
 
           <div className="about-grid">
             <div className="about-copy" data-reveal="true">
+              <img className="about-portrait" src={identity.portraitImage} alt={identity.fullName} width="796" height="1024" />
               <h2>
                 {about.headingLines[0]}
                 <br />
